@@ -1,6 +1,15 @@
 name-computer:
 
   lookup:
+    # Optional. Computer name to set. Used when the `name-computer:computername`
+    # grain is unset or does not match `pattern`. If no name matches, the state
+    # does nothing.
+    computername: <Computer Name>
+
+    # Optional. PCRE that the computer name must match. Defaults to `.*`, which
+    # matches any value. Can also be set with the `name-computer:pattern` grain.
+    pattern: <Name Pattern>
+
     # Optional. If provided, DNS domain will be appended to hostname on Linux
     # systems. Also used to create DNS record when `nameserver` is also provided.
     dns_domain: <DNS Domain>
